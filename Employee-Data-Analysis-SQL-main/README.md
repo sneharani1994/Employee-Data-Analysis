@@ -1,47 +1,42 @@
-# 📊 Employee Data Analysis Using MySQL
+# 📊 SQL Practice Repository – 100 Questions Using MySQL
 
-![SQL](https://img.shields.io/badge/Database-MySQL-blue?logo=mysql)
-![SQL Project](https://img.shields.io/badge/Project-SQL%20Analysis-orange)
-![Status](https://img.shields.io/badge/Status-Completed-success)
+## 📌 Repository Overview
 
-## 📌 Project Overview
+This repository contains 100 SQL practice questions and solutions based on employee-related data using MySQL.
 
-The **Employee Data Analysis Project** is a SQL-based data analysis project designed to extract meaningful business insights from employee-related data.
+The purpose of this repository is to strengthen SQL fundamentals and develop practical problem-solving skills through real-world, employee-related database scenarios.
 
-The project focuses on analyzing employee demographics, departmental distribution, salary structures, performance evaluations, leave records, and employee-manager relationships.
+The questions cover employee demographics, departmental distribution, salary analysis, performance evaluations, leave records, and employee-manager relationships.
 
-Using MySQL queries, this project helps understand workforce distribution, compensation patterns, employee performance, and organizational structure.
+## 🎯 Learning Objectives
 
-## 🎯 Project Objectives
-
-- Analyze employee distribution across different departments.
-- Identify departments with the highest number of employees.
-- Calculate average, highest, and lowest salaries.
-- Analyze employee performance scores.
-- Identify employees with the highest leave records.
-- Understand employee-manager relationships.
-- Generate meaningful insights using SQL queries.
+- Practice writing SQL queries to retrieve and analyze data.
+- Understand relationships between multiple database tables.
+- Solve business-oriented SQL problems.
+- Improve knowledge of aggregate functions and grouping.
+- Practice joins and subqueries.
+- Develop logical thinking and SQL problem-solving skills.
 
 ## 🛠️ Technologies Used
 
 - **Database:** MySQL
 - **Query Language:** SQL
-- **Tools:** MySQL Workbench
-- **Version Control:** Git & GitHub
+- **Database Tool:** MySQL Workbench
+- **Version Control:** Git and GitHub
 
 ## 🗂️ Database Schema
 
-The project consists of five relational tables:
+The repository uses five relational tables:
 
 | Table Name | Description |
 |---|---|
-| `employees` | Stores employee details, salary, designation, and department |
-| `departments` | Stores department names, managers, and locations |
-| `salaries` | Maintains historical salary records |
-| `employee_performance` | Stores employee performance scores and review details |
-| `employee_leave` | Maintains employee leave records |
+| employees | Stores employee details, salary, designation, and department |
+| departments | Stores department names, managers, and locations |
+| salaries | Maintains historical salary records |
+| employee_performance | Stores employee performance scores and review details |
+| employee_leave | Maintains employee leave records |
 
-### 🔗 Database Relationships
+## 🔗 Database Relationships
 
 - One department can have multiple employees.
 - One employee can have multiple salary records.
@@ -49,53 +44,53 @@ The project consists of five relational tables:
 - One employee can have multiple leave records.
 - Managers are also linked through employee records.
 
-## 💡 SQL Concepts Implemented
+## 💡 SQL Concepts Practiced
 
-This project demonstrates practical implementation of the following SQL concepts:
+This repository covers the following SQL concepts:
 
-- SELECT, WHERE, ORDER BY
-- GROUP BY and HAVING
-- INNER JOIN and LEFT JOIN
+- SELECT
+- WHERE
+- ORDER BY
+- GROUP BY
+- HAVING
+- INNER JOIN
+- LEFT JOIN
+- SELF JOIN
 - Aggregate Functions (COUNT, SUM, AVG, MAX, MIN)
 - Subqueries
-- Self Join
 - Date Functions (DATEDIFF, CURDATE)
 - Primary Keys and Foreign Keys
-- Aliases and LIMIT
+- Aliases
+- LIMIT
 
-## 📈 Business Questions Solved
+## 📚 Practice Questions – 100 SQL Queries
 
-The project contains 13 SQL queries divided into four major categories.
+The repository contains 100 SQL practice questions with their corresponding solutions.
 
-### 1️⃣ Employee Demographics & Department Overview
+The questions are based on different employee data analysis scenarios, including:
 
-1. Find the total number of employees in each department.
-2. Identify the department with the most employees.
-3. Find employees who have worked for more than five years.
-4. Identify the department with the highest average performance score.
+### 1. Employee Demographics & Department Analysis
+Practice queries related to employee details, department distribution, and employee experience.
 
-### 2️⃣ Salary & Compensation Analysis
+### 2. Salary & Compensation Analysis
+Practice calculating average salaries, identifying salary differences, and analyzing departmental salary expenditure.
 
-5. Calculate the average salary by department.
-6. Find the highest and lowest salary in each department.
-7. Identify employees earning more than their department's average salary.
-8. Calculate total salary expenditure by department.
+### 3. Employee Performance Analysis
+Analyze employee performance scores, performance reviews, and departmental performance.
 
-### 3️⃣ Employee Performance & Engagement
+### 4. Employee Leave Analysis
+Practice queries related to employee leave records, leave counts, and employees who have not taken leave.
 
-9. Find employees with a performance score of 5.
-10. Calculate the average performance score by department.
-11. Identify the employee who has taken the most leaves.
-12. Find employees who have not taken any leaves.
+### 5. Employee & Manager Relationships
+Practice self joins and queries involving employee-manager relationships.
 
-### 4️⃣ Employee Management
+### 6. Advanced SQL Practice
+Solve problems using joins, aggregate functions, subqueries, and other SQL concepts.
 
-13. Display employees along with their respective managers' names.
-
-## 📂 Project Structure
+## 📂 Repository Structure
 
 ```text
-Employee-Data-Analysis-SQL/
+SQL-Practice/
 │
 ├── README.md
 │
@@ -104,13 +99,13 @@ Employee-Data-Analysis-SQL/
 └── query_analysis.sql
 ```
 
-**File Description:**
+### File Description
 
-- `schema_and_data.sql` – Creates the database tables, relationships, and sample records.
-- `query_analysis.sql` – Contains all 13 SQL queries used for employee data analysis.
-- `README.md` – Provides project documentation and execution instructions.
+- **schema_and_data.sql** – Contains database creation, table structures, relationships, and sample records.
+- **query_analysis.sql** – Contains 100 SQL practice questions and their corresponding solutions.
+- **README.md** – Provides repository documentation and execution instructions.
 
-## ⚙️ How to Run the Project
+## ⚙️ How to Run
 
 ### Step 1: Install MySQL
 
@@ -119,61 +114,61 @@ Install MySQL Server and MySQL Workbench.
 ### Step 2: Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Employee-Data-Analysis-SQL.git
+git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY_NAME.git
 ```
 
 ### Step 3: Open MySQL Workbench
 
-Connect to your local MySQL server.
+Connect to your local MySQL Server.
 
 ### Step 4: Create Database and Insert Data
 
 Open and execute:
 
-```text
+```sql
 schema_and_data.sql
 ```
 
-This script creates the required tables and inserts sample data.
+This script creates the database tables and inserts sample records.
 
-### Step 5: Execute SQL Queries
+### Step 5: Execute SQL Practice Queries
 
 Open:
 
-```text
+```sql
 query_analysis.sql
 ```
 
-Execute the queries to perform employee data analysis.
+Execute the queries to practice SQL concepts and analyze employee-related data.
 
-## 📚 Key Learnings
+## 📈 Learning Outcomes
 
-Through this project, I gained practical experience in:
+Through this SQL practice repository, I aim to:
 
-- Designing relational database structures.
-- Writing SQL queries to solve business problems.
-- Joining multiple tables to retrieve meaningful information.
-- Using aggregate functions for data analysis.
-- Applying subqueries to solve complex analytical questions.
-- Understanding employee data and generating business-oriented insights.
+- Strengthen my SQL fundamentals.
+- Improve query-writing and problem-solving skills.
+- Understand relational database concepts.
+- Gain practical experience with joins and subqueries.
+- Learn to solve business-oriented database problems.
+- Build confidence in writing SQL queries for technical assessments and interviews.
 
 ## 🚀 Future Improvements
 
-- Increase the dataset to analyze larger employee records.
-- Implement advanced SQL concepts such as CTEs and Window Functions.
-- Add more complex analytical queries.
-- Create a dashboard to visualize employee data and business insights.
+- Add more SQL practice questions.
+- Practice Common Table Expressions (CTEs).
+- Explore Window Functions.
+- Work with larger datasets.
+- Practice more complex SQL interview questions.
 
-## 👨‍💻 Author
+## 👩‍💻 Author
 
-**Arnav Raj**
+**Sneha Rani**
 
 Computer Science & Engineering (AIML)
 
-GitHub: [Visit My GitHub](https://github.com/arnav7850)
-
-LinkedIn: [Connect with Me](https://www.linkedin.com/in/arnav-raj-32156a299/)
+- GitHub: [Visit My GitHub](https://github.com/sneharani1994)
+- LinkedIn: [Connect with Me](www.linkedin.com/in/sneha-rani-433676370)
 
 ---
 
-⭐ If you find this project useful, feel free to explore the repository!
+⭐ If you find this repository useful, feel free to explore the SQL practice questions and solutions!
