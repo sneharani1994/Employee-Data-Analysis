@@ -78,24 +78,21 @@ FROM
 GROUP BY department_name;
 
 -- 7. Employees with Salary Greater than the Department Average
-SELECT 
+
+SELECT
     e.emp_id,
     e.first_name,
     e.last_name,
     e.salary,
     d.department_name
-FROM
-    employees e
-        INNER JOIN
-    departments d ON e.department_id = d.dep_id
-WHERE
-    e.salary > (SELECT 
-            AVG(salary)
-        FROM
-            employees
-        WHERE
-            e.department_id = d.dep_id
-            );
+FROM employees e
+INNER JOIN departments d
+    ON e.department_id = d.dep_id
+WHERE e.salary > (
+    SELECT AVG(e2.salary)
+    FROM employees e2
+    WHERE e2.department_id = e.department_id
+);
             
 -- 8. Total Salary Expenditure by Department
 SELECT 
